@@ -30,23 +30,6 @@ It generates cryptographic hash values for files and compares them against previ
 - Operating System (OS) module
 - Time and DateTime modules
 
-## 📂 Project Structure
-
-```text
-File-Integrity-Checker/
-│
-├── plc.py
-├── gui.py
-├── sample.txt
-├── student_records.txt
-├── college_marks.txt
-│
-├── database/
-│   └── hash_database.json
-│
-├── README.md
-└── .gitignore
-```
 
 ## ⚙️ Installation and Execution
 
